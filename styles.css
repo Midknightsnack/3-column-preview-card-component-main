@@ -1,0 +1,79 @@
+body{
+    background-color: hsl(0, 0%, 95%);
+    /* font-family: "Lexend Deca", sans-serif;
+    font-family: "Big Shoulders", sans-serif; */
+}
+
+.preview-card{
+    background-color: hsl(244, 100%, 92%);
+    border-radius: 10px;
+    margin: auto;
+    width: 70em;
+    height: 35em;
+    overflow: hidden;
+
+    position: absolute;
+    top: 0; 
+    bottom: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.car-column{
+    padding: 3.5em;
+    box-sizing: border-box;
+}
+
+.sedans{
+    background-color: hsl(31, 77%, 52%);
+    color: hsl(31, 77%, 52%);
+}
+
+.suvs{
+    background-color: hsl(184, 100%, 22%);
+    color: hsl(184, 100%, 22%);
+}
+
+.luxury{
+    background-color: hsl(179, 100%, 13%);
+    color: hsl(179, 100%, 13%);
+}
+
+.header{
+    font-family: "Big Shoulders", sans-serif;
+    color:hsl(0, 0%, 95%);
+    font-size: 40px;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin: 30px 0px;
+}
+
+.car-desc{
+    font-family: "Lexend Deca", sans-serif;
+    color: hsla(0, 0%, 100%, 0.75);
+    font-weight: 400;
+    line-height: 1.8;
+    letter-spacing: 0.8px;
+}
+
+.learn-more-btn{
+    position: absolute;
+    bottom: 3.5em;
+    border: 2px solid hsl(0, 0%, 95%);
+    border-radius: 40px;
+    width: 16%;
+
+    padding: 16px 20px;
+    background-color: hsl(0, 0%, 95%);
+    font-family: "Lexend Deca", sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.learn-more-btn:hover{
+    cursor: pointer;
+    background-color: hsla(0, 0%, 0%, 0);
+    color: hsl(0, 0%, 95%);
+}
